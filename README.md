@@ -22,9 +22,9 @@
 
 - 🎓 Final-year B.Tech Information Technology student at G.H. Raisoni College of Engineering and Management, Pune.
 - 💻 I enjoy building full-stack web applications and solving real-world problems through technology.
-- 🤖 Interested in AI integration, backend development and scalable web applications.
+- 🤖 Interested in AI integration and backend development.
 - 🧩 Solved 450+ problems on LeetCode using Java.
-- 🌱 Currently exploring system design and advanced backend development.
+- 🚀 Open to software development internships and full-time opportunities.
 - 📫 Reach me at **vishwjitpatil01@gmail.com**
 
 ---
